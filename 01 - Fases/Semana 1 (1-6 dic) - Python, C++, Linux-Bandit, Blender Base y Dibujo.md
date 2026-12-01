@@ -35,7 +35,7 @@ tags:
 ## 🗓️ Plan Día por Día
 
 ### Mar 1 dic (Día 1)
-- [x] **12:00–14:15 🧠:** Reparar `blender` + instalar `krita`/`syncthing` (15 m) · `Git y GitHub` + `Python Bootcamp` (saltar básicos → comprehensions, decoradores, POO, `pytest`).
+- [ ] **12:00–14:15 🧠:** Reparar `blender` + instalar `krita`/`syncthing` (15 m) · `Git y GitHub` + `Python Bootcamp` (saltar básicos → comprehensions, decoradores, POO, `pytest`).
 - [ ] **15:00–17:00 ⚙️:** **OverTheWire: Bandit** niveles 0–15 por SSH desde tu terminal Arch (`ssh bandit0@bandit.labs.overthewire.org -p 2220`).
 - [ ] **17:30–19:45 🎨:** `Blender la guía completa para novatos` — navegación, atajos (`G`/`R`/`S`, `Tab`, `E`, `I`, `Ctrl+R`), activar GPU OptiX/CUDA RTX 5070 Ti y primer objeto simple.
 - [ ] **20:15–21:30 ✏️:** Calentamiento de línea (15 m) + cajas y cilindros rotados en 3D + fundamentos de **perspectiva de 1 punto**.
