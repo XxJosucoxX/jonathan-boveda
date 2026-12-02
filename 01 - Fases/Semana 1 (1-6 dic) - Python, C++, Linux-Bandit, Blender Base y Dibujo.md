@@ -42,7 +42,7 @@ tags:
 - [ ] **21:30–22:15 🇬🇧:** Bloque diario de Inglés + resumen del Día 1 escrito en inglés.
 
 ### Mié 2 dic (Día 2)
-- [x] **12:00–14:15 🧠:** `OOP Design Patterns in Python` (5 patrones) + `DSA in Python` + `Python: Design and Analysis of Algorithm`.
+- [ ] **12:00–14:15 🧠:** `OOP Design Patterns in Python` (5 patrones) + `DSA in Python` + `Python: Design and Analysis of Algorithm`.
 - [ ] **15:00–17:00 ⚙️:** **Bandit** niveles 16–25 (SSH, puertos, cron, SUID) + **MIT Missing Semester** Lecture 4 (`sed`/`awk`/regex en logs) + explorar `/proc/$$/maps`.
 - [ ] **17:30–19:45 🎨:** `Blender novatos` — modificadores esenciales (`Mirror`, `Subdivision`, `Bevel`, `Solidify`, `Array`) y modelar un **prop estilo anime** (ej. espada, mochila o máquina expendedora japonesa).
 - [ ] **20:15–21:30 ✏️:** **Perspectiva de 2 puntos** (dibujar 3 edificios/habitaciones simples) + inicio de **cabeza anime** (método Loomis simplificado: esfera + mandíbula + cruz de orientación).
